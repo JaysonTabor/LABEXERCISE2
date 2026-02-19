@@ -1,57 +1,54 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>My Angular Shop</title>
-    
-</head>
-<body>
-
+<div class="container">
+  
+  <header class="header">
+    <div class="logo">
+      <h1>TabsShoes/Angular Shop</h1>
+    </div>
     <nav class="navbar">
-        <div class="logo">
-            
-            <span>TabsShoes/Angular Shop</span>
-        </div>
-        <ul class="nav-links">
-            <li><a href="#">Home</a></li>
-            <li><a href="#">About</a></li>
-            <li><a href="#">Contact</a></li>
-        </ul>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Shop</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
     </nav>
+  </header>
 
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Step Into Comfort, Walk With Style</h2>
+      <button>Shop Now</button>
+    </div>
     
-    <section class="products">
-        <h1>Our Shoes Collection</h1>
+  </section>
+  
+<app-products></app-products>
 
-        <div class="product-container">
+ 
 
-            <div class="product-card">
-               
-                <h2>Running Shoes</h2>
-                <p class="price">$79.99</p>
-                <button>Add to Cart</button>
-            </div>
+  <!-- Features Section -->
+  <section class="features">
+    <h2>Why Choose Our Shoes?</h2>
+    <div class="feature-cards">
+      <div class="feature-card">
+        <h3>Optimal Foot Health and Support</h3>
+        <p>We prioritize ergonomic designs, including superior arch support and cushioning,
+             which help prevent common issues like plantar fasciitis, bunions, and general foot fatigue.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Stability and Injury Prevention</h3>
+        <p>With a focus on stable heel structures and non-slip soles, our shoes reduce the risk of ankle twists and slips.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Durability and Quality</h3>
+        <p> Built to withstand daily wear and tear, our shoes are an investment in long-lasting comfort and protection.</p>
+      </div>
+    </div>
+  </section>
 
-            <div class="product-card">
-                
-                <h2>Casual Sneakers</h2>
-                <p class="price">$59.99</p>
-                <button>Add to Cart</button>
-            </div>
-
-            <div class="product-card">
-               
-                <h2>Sports Shoes</h2>
-                <p class="price">$89.99</p>
-                <button>Add to Cart</button>
-            </div>
-<!-- Footer -->
-<footer class="footer">
-    <p>© 2026 TabsShoes All Rights Reserved.</p>
-</footer>
-
-        </div>
-    </section>
-
-</body>
-</html>
+  <!-- Footer Section -->
+  <footer class="footer">
+    <p>&copy; 2026 Tabs Shoe Store. All Rights Reserved.</p>
+  </footer>
+</div>
